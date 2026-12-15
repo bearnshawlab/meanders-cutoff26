@@ -34,7 +34,7 @@ CHPC/Slurm job scripts and campaign orchestration.
 | `tools/audit_word_shards.py` | Fingerprints the family and runs the sharded word audit. |
 | `tools/staged_growth.py` | Initialization and the four numerical stages. |
 | `tools/export_growth_family.cpp`, `tools/check_growth_family.py` | Family generation (see below). |
-| `scripts/` | New helpers, not part of the frozen source: `check_frozen_subset.py` and `pilot14.sh`. |
+| `scripts/` | New helpers, not part of the frozen source: `check_frozen_subset.py`, the stage scripts in `scripts/verify/`, and `pilot14.sh`. |
 
 ## Check the provenance
 
@@ -58,7 +58,7 @@ file here against that manifest.
 scripts/pilot14.sh /path/to/new/work-directory
 ```
 
-The pilot runs the same route as the cutoff-$26$ verification at cutoff $14$:
+The pilot runs every stage script below at cutoff $14$, in one process:
 
 1. It fingerprints the packaged family and audits it against the cutoff-$12$
    prefix certificate.
@@ -67,22 +67,58 @@ The pilot runs the same route as the cutoff-$26$ verification at cutoff $14$:
    $\mu\leq12.925273$.
 
 It takes about a minute and well under $1$ GiB of memory. It exercises the
-code; it does not verify the cutoff-$26$ bound. The original runs used CPython
-$3.14.5$. The pilot has also passed on CPython $3.12.3$. Set `PYTHON` to choose
-an interpreter.
+same code and scripts as the cutoff-$26$ route; it does not verify the
+cutoff-$26$ bound. The original runs used CPython $3.14.5$; the pilot has been
+tested on CPython $3.12.3$. Set `PYTHON` to choose an interpreter.
 
 ## Verify the cutoff-$26$ bound
 
-Follow the verification guide:
+The verification guide is authoritative:
 <https://www.math.utah.edu/~earnshaw/notes/cutoff-26-meander-bound/verification.html>.
-It is also included in the kit as `verification/verification.md`.
-The guide's pin check expects all $45$ frozen files, so run it from the kit's
-`source/` tree. The $28$ files here are byte-identical to the corresponding
-files there, which the provenance check above confirms.
+It is also included in the kit as `verification/verification.md`. The scripts
+in `scripts/verify/` transcribe it, one script per step, with the same pins,
+resource stops and checks. Read the guide before launching anything.
 
 The full route is cluster-scale. Restoring the family needs $7.23$ GiB. The
 audit takes eight single-CPU slots of up to $64$ hours. Each numerical stage
-needs up to $320$ GiB of memory and up to $60$ hours.
+needs up to $320$ GiB of memory and up to $60$ hours. Run each step below in
+its own allocation, using whatever scheduler you have; the scripts do not
+submit jobs.
+
+First, in a release directory, download the five release files, check them
+and extract the family and the kit, as the guide's first section describes.
+That directory must contain `bundle/` and `verification/`. Then, with `PYTHON`
+set to CPython $3.14.5$ and `WORK` a new directory on scratch:
+
+| Step | Command | Allocation |
+|---|---|---|
+| 1 | `scripts/verify/setup.sh "$WORK" RELEASE_DIR` | small |
+| 2 | `scripts/verify/prepare.sh "$WORK"` | $4$ GiB, $2$ hours |
+| 3 | `scripts/verify/audit-slot.sh "$WORK" SLOT` for each `SLOT` from $0$ to $7$ | $4$ GiB, $64$ hours each |
+| 4 | `scripts/verify/reduce.sh "$WORK"` | $4$ GiB, $9$ hours |
+| 5 | `scripts/verify/init.sh "$WORK"` | $320$ GiB, $36$ hours |
+| 6 | `scripts/verify/stage.sh "$WORK" STAGE` for `setup`, `cluster`, `majorant`, `majorant_derivative`, in order | $320$ GiB, $36$ hours for `setup` and $60$ hours for each solve |
+| 7 | `scripts/verify/final-check.sh "$WORK"` | enough memory to load the checkpoints |
+
+Every step does the following:
+- It checks the pins before and after its commands.
+- It refuses to overwrite an existing log.
+- It records the values later steps need (`AUDIT_SHA256`, `RUN_SHA256`) in
+  `$WORK/pins.env`.
+- Before each solve, `stage.sh` applies the guide's planning gate.
+- Step 7 requires the recomputed record to equal the pinned certificate.
+
+Step 2 restores the family into
+`src/meanders/data/cluster_family26.json`, where the code expects it.
+
+The scripts differ from the guide in one respect. The guide checks all $45$
+frozen files in the kit's `source/` tree. The scripts run from this repository
+and check its $28$ frozen files against the kit's manifest. The other $17$
+files are not used by this route.
+
+At cutoff $14$, the scripts have been tested end to end through the pilot. At
+cutoff $26$, they have not been run: their pins were checked against the
+release files, but not their resource stops or the cutoff-$26$ setup.
 
 ## Generate the input family
 
