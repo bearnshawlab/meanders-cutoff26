@@ -1,4 +1,4 @@
-# Code for the cutoff-$26$ meander bound
+# Code for the cutoff-26 meander bound
 
 This repository contains the code that certified the upper bound
 
@@ -52,7 +52,7 @@ python3 scripts/check_frozen_subset.py --kit-manifest verification/source-files.
 This checks the kit manifest against its pinned hash, then checks every frozen
 file here against that manifest.
 
-## Run the cutoff-$14$ pilot
+## Run the cutoff-14 pilot
 
 ```bash
 scripts/pilot14.sh /path/to/new/work-directory
@@ -71,7 +71,7 @@ same code and scripts as the cutoff-$26$ route; it does not verify the
 cutoff-$26$ bound. The original runs used CPython $3.14.5$; the pilot has been
 tested on CPython $3.12.3$. Set `PYTHON` to choose an interpreter.
 
-## Verify the cutoff-$26$ bound
+## Verify the cutoff-26 bound
 
 The verification guide is authoritative:
 <https://www.math.utah.edu/~earnshaw/notes/cutoff-26-meander-bound/verification.html>.
