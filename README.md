@@ -28,9 +28,9 @@ CHPC/Slurm job scripts and campaign orchestration.
 | Path | Contents |
 |---|---|
 | `src/meanders/` | The library: word families, overlap graphs, exact interval arithmetic, the grouped linear system and its certified solves, the sharded audit, and the staged run with its resource guards. Pure Python standard library; no third-party packages. |
-| `src/meanders/data/cluster_family14.json` | The cutoff-$14$ input family, for the pilot below. |
-| `data/growth_bound_cutoff{12,14,24}.json` | Earlier certificates. The cutoff-$24$ one is the prefix certificate for the cutoff-$26$ audit. |
-| `tools/family_bundle.py` | Restores the cutoff-$26$ family from the release's compressed parts. |
+| `src/meanders/data/cluster_family14.json` | The cutoff-14 input family, for the pilot below. |
+| `data/growth_bound_cutoff{12,14,24}.json` | Earlier certificates. The cutoff-24 one is the prefix certificate for the cutoff-26 audit. |
+| `tools/family_bundle.py` | Restores the cutoff-26 family from the release's compressed parts. |
 | `tools/audit_word_shards.py` | Fingerprints the family and runs the sharded word audit. |
 | `tools/staged_growth.py` | Initialization and the four numerical stages. |
 | `tools/export_growth_family.cpp`, `tools/check_growth_family.py` | Family generation (see below). |
@@ -60,15 +60,15 @@ scripts/pilot14.sh /path/to/new/work-directory
 
 The pilot runs every stage script below at cutoff $14$, in one process:
 
-1. It fingerprints the packaged family and audits it against the cutoff-$12$
+1. It fingerprints the packaged family and audits it against the cutoff-12
    prefix certificate.
 2. It recomputes the four numerical stages.
-3. It requires the result to equal the archived cutoff-$14$ certificate,
+3. It requires the result to equal the archived cutoff-14 certificate,
    $\mu\leq12.925273$.
 
 It takes about a minute and well under $1$ GiB of memory. It exercises the
-same code and scripts as the cutoff-$26$ route; it does not verify the
-cutoff-$26$ bound. The original runs used CPython $3.14.5$; the pilot has been
+same code and scripts as the cutoff-26 route; it does not verify the
+cutoff-26 bound. The original runs used CPython $3.14.5$; the pilot has been
 tested on CPython $3.12.3$. Set `PYTHON` to choose an interpreter.
 
 ## Verify the cutoff-26 bound
@@ -118,12 +118,12 @@ files are not used by this route.
 
 At cutoff $14$, the scripts have been tested end to end through the pilot. At
 cutoff $26$, they have not been run: their pins were checked against the
-release files, but not their resource stops or the cutoff-$26$ setup.
+release files, but not their resource stops or the cutoff-26 setup.
 
 ## Generate the input family
 
-The release supplies the cutoff-$26$ input family
-($224356801$ representative words and $5564606$ primitive jumps), so
+The release supplies the cutoff-26 input family
+(224,356,801 representative words and 5,564,606 primitive jumps), so
 verification does not need this step. To regenerate it, you need the generator
 `meander_upper.cpp` by Caroppo, Da Lozzo, Di Battista and Vihrovs:
 
@@ -147,8 +147,8 @@ PYTHONPATH=src python3 tools/check_growth_family.py --cutoff 10 \
 ```
 
 The wrapper exports only combinatorial data. It runs no cluster solve or
-floating-point root search. The cutoff-$26$ command above stops itself at
-$56$ GiB of memory or $129000$ seconds (about $36$ hours).
+floating-point root search. The cutoff-26 command above stops itself at
+$56$ GiB of memory or 129,000 seconds (about $36$ hours).
 Compare the regenerated family with the released one by its fingerprint
 (`tools/audit_word_shards.py fingerprint`), as the verification guide does.
 
