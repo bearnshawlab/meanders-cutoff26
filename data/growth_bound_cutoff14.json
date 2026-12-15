@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "model": "scc-residual-grouped-finite-shift-grammar",
+  "cutoff": 14,
+  "family_sha256": "ec721ed451bad9b14d4c9ebef54969303c438d9c9cb147d344dc7aee51bedfb6",
+  "representatives": 3379,
+  "primitive_jumps": 352,
+  "overlap_edges": 364374,
+  "radius": "27815069/100000000",
+  "claimed_mu_upper": "12925273/1000000",
+  "max_jumps": 50,
+  "substitution_rounds": 20,
+  "bits": 160,
+  "iterations": 64,
+  "denominator": {
+    "lower_numerator": "11156787466612017383916843376687178671034",
+    "upper_numerator": "11156787466612017383916843376687178804968"
+  },
+  "derivative_majorant": {
+    "lower_numerator": "3032016100197367808328715175489647590861707837972",
+    "upper_numerator": "3032016100197367808328715175489647590861729754468"
+  },
+  "global_row_norm_upper": "316",
+  "solves": {
+    "cluster": {
+      "operator_sign": 1,
+      "direct_blocks": 2497,
+      "cyclic_blocks": [
+        {
+          "norm_upper": "960374/1283047",
+          "residual_upper": "73/10415340037521742232022841862057690757753093488640",
+          "error_upper": "93662431/3360749015927253131233506452155741249876463935259934720",
+          "iterations": 64,
+          "size": 1304,
+          "indices_sha256": "c44fc03e1a15e269a9e65e45f61a838345f132ccfbdfd5c645072d5e6e0cae2b",
+          "weights_sha256": "f26f7edbf10e10b0e193ba7dca053a5070a644b249a6b38381c7e08a698b6b79",
+          "min_weight": "1037/1024",
+          "max_weight": "1283047/4096"
+        }
+      ]
+    },
+    "majorant": {
+      "operator_sign": -1,
+      "direct_blocks": 2497,
+      "cyclic_blocks": [
+        {
+          "norm_upper": "960374/1283047",
+          "residual_upper": "37/5207670018760871116011420931028845378876546744320",
+          "error_upper": "47472739/1680374507963626565616753226077870624938231967629967360",
+          "iterations": 64,
+          "size": 1304,
+          "indices_sha256": "c44fc03e1a15e269a9e65e45f61a838345f132ccfbdfd5c645072d5e6e0cae2b",
+          "weights_sha256": "f26f7edbf10e10b0e193ba7dca053a5070a644b249a6b38381c7e08a698b6b79",
+          "min_weight": "1037/1024",
+          "max_weight": "1283047/4096"
+        }
+      ]
+    },
+    "majorant_derivative": {
+      "operator_sign": -1,
+      "direct_blocks": 2497,
+      "cyclic_blocks": [
+        {
+          "norm_upper": "960374/1283047",
+          "residual_upper": "1763/1487905719645963176003263123151098679679013355520",
+          "error_upper": "2262011861/480107002275321875890500921736534464268066276465704960",
+          "iterations": 64,
+          "size": 1304,
+          "indices_sha256": "c44fc03e1a15e269a9e65e45f61a838345f132ccfbdfd5c645072d5e6e0cae2b",
+          "weights_sha256": "f26f7edbf10e10b0e193ba7dca053a5070a644b249a6b38381c7e08a698b6b79",
+          "min_weight": "1037/1024",
+          "max_weight": "1283047/4096"
+        }
+      ]
+    }
+  },
+  "auxiliary_prefix_sums": 422,
+  "grouped_operator_edges": 7716,
+  "overlap_groups": 3858
+}

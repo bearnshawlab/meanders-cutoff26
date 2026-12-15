@@ -1,0 +1,20 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0) notice
+
+The lab-owned article, technical note, verification documentation, and data
+contributions identified in LICENSE-INVENTORY.json are offered under CC BY 4.0,
+to the extent the licensor holds applicable rights. This notice identifies the
+license; it is not a replacement for its complete legal terms:
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+Suggested attribution: Earnshaw Lab, University of Utah, "A reproducible upper
+bound for the meander growth constant", cutoff-26 result and verification data,
+https://www.math.utah.edu/~earnshaw/ . Preserve the supplied source, certificate,
+and evidence provenance. When reusing, identify changes and include the license
+link as required by CC BY 4.0; do not imply endorsement.
+
+This grant covers lab-owned contributions only. It does not relicense third-party
+material, external generator source, dependencies, quoted works, or independent
+rights in third-party material. Scientific facts, mathematical results, and other
+material outside copyright remain available without relying on this grant. No
+warranty is given; consult the license for its terms and limitations.

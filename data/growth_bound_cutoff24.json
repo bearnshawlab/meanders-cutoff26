@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "model": "scc-residual-grouped-finite-shift-grammar",
+  "cutoff": 24,
+  "family_sha256": "a74a7109e0946157ef1fff92cdaffd9eb28d5f922189ad6bc19422b7507bfbad",
+  "representatives": 34104521,
+  "primitive_jumps": 1028316,
+  "overlap_edges": 25254018254868,
+  "radius": "2794503/10000000",
+  "claimed_mu_upper": "3201333/250000",
+  "max_jumps": 50,
+  "substitution_rounds": 20,
+  "bits": 160,
+  "iterations": 64,
+  "denominator": {
+    "lower_numerator": "10164951329131726036824782753349546695441",
+    "upper_numerator": "10164951329131726036824824176708282275583"
+  },
+  "derivative_majorant": {
+    "lower_numerator": "4619584168028709060885851910218960658764044093262",
+    "upper_numerator": "4619584168028709060885851910238521057219971485896"
+  },
+  "global_row_norm_upper": "2707825",
+  "solves": {
+    "cluster": {
+      "operator_sign": 1,
+      "direct_blocks": 16109047,
+      "cyclic_blocks": [
+        {
+          "norm_upper": "508180810714019562395455032298472433977332005236396637/620877317823370174065666696161780426834762746805878784",
+          "residual_upper": "25339782091/303162752843442467805501316485244349040411497463808",
+          "error_upper": "51895873722368/112696507109350611670211663863307992857430741569482147",
+          "iterations": 64,
+          "size": 20549586,
+          "indices_sha256": "509ceed7ce5a07224d42b1f46d283c0cd838c4194dfbb06101956fe2eaf38f57",
+          "weights_sha256": "668128bc57cf8d9938e2dbd26e36cd38eedbc5c95275067efb38c294bde30c33",
+          "min_weight": "4125/4096",
+          "max_weight": "8093763821/2048"
+        }
+      ]
+    },
+    "majorant": {
+      "operator_sign": -1,
+      "direct_blocks": 16109047,
+      "cyclic_blocks": [
+        {
+          "norm_upper": "508180810714019562395455032298472433977332005236396637/620877317823370174065666696161780426834762746805878784",
+          "residual_upper": "25342142833/303162752843442467805501316485244349040411497463808",
+          "error_upper": "51900708521984/112696507109350611670211663863307992857430741569482147",
+          "iterations": 64,
+          "size": 20549586,
+          "indices_sha256": "509ceed7ce5a07224d42b1f46d283c0cd838c4194dfbb06101956fe2eaf38f57",
+          "weights_sha256": "668128bc57cf8d9938e2dbd26e36cd38eedbc5c95275067efb38c294bde30c33",
+          "min_weight": "4125/4096",
+          "max_weight": "8093763821/2048"
+        }
+      ]
+    },
+    "majorant_derivative": {
+      "operator_sign": -1,
+      "direct_blocks": 16109047,
+      "cyclic_blocks": [
+        {
+          "norm_upper": "508180810714019562395455032298472433977332005236396637/620877317823370174065666696161780426834762746805878784",
+          "residual_upper": "1559908987627/40103519293498413717916248312576639089650606014464",
+          "error_upper": "1357174530021751972864/6333205610024176324030884874126319274609035383980188214959",
+          "iterations": 64,
+          "size": 20549586,
+          "indices_sha256": "509ceed7ce5a07224d42b1f46d283c0cd838c4194dfbb06101956fe2eaf38f57",
+          "weights_sha256": "668128bc57cf8d9938e2dbd26e36cd38eedbc5c95275067efb38c294bde30c33",
+          "min_weight": "4125/4096",
+          "max_weight": "8093763821/2048"
+        }
+      ]
+    }
+  },
+  "auxiliary_prefix_sums": 2554112,
+  "grouped_operator_edges": 136565460,
+  "overlap_groups": 68282730
+}

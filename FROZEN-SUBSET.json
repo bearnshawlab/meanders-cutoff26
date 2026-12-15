@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "description": "Byte-identical subset of the 45 frozen source files that produced the cutoff-26 certificate mu <= 200069/15625 = 12.804416. Every file listed here must match the frozen manifest verification/source-files.json in the public verification kit.",
+  "release": "https://www.math.utah.edu/~earnshaw/downloads/meanders/cutoff26/v1/",
+  "verification_kit": "meanders-cutoff26-verification-public-v5.tar.gz",
+  "frozen_manifest": "verification/source-files.json",
+  "frozen_manifest_sha256": "0262c7a22485bfea6cda98ba41b3414dc4a878146b067e536a244adab21f8ca2",
+  "frozen_manifest_files": 45,
+  "license_scope": "Lab-owned contributions only; external and third-party rights excluded. MIT: LICENSE. CC BY 4.0: LICENSE-CC-BY-4.0-NOTICE.txt.",
+  "files": {
+    "data/growth_bound_cutoff12.json": {
+      "sha256": "4ba811f49e289f86f0d66fc3cf9efaef74946a0202bbad004eafe437c864cc8e",
+      "license": "CC-BY-4.0"
+    },
+    "data/growth_bound_cutoff14.json": {
+      "sha256": "328b3f9b935337d593126e72d3ed44fdc7cee3b27aaae419338fbb07eb0e1022",
+      "license": "CC-BY-4.0"
+    },
+    "data/growth_bound_cutoff24.json": {
+      "sha256": "8e7364004107d6995e2deefd444abd2d07cd6c0505da9b39b507dc9393f7e573",
+      "license": "CC-BY-4.0"
+    },
+    "src/meanders/__init__.py": {
+      "sha256": "e336a2af999b3701f2969415080fb4252f077984f15ecb67e3bf92c57f5e8cf4",
+      "license": "MIT"
+    },
+    "src/meanders/candidate_validation.py": {
+      "sha256": "494b452b2ae0771725f3de4501c5f3899d0e2d6d7f8cae13d5ab338264a6aad7",
+      "license": "MIT"
+    },
+    "src/meanders/certified_linear.py": {
+      "sha256": "d3282050b8106684b0b7ce14730b5a04355d31e3104f4ebca5a607993145c378",
+      "license": "MIT"
+    },
+    "src/meanders/cluster_bounds.py": {
+      "sha256": "9573655c91acb0b252eeda333a06b913454f5bbda6bd42d04e0fdca38cede5dc",
+      "license": "MIT"
+    },
+    "src/meanders/connectivity.py": {
+      "sha256": "c618c40ba277a8880844c4f7174c498f791f95e755b9db1a4f0950b2e73164c7",
+      "license": "MIT"
+    },
+    "src/meanders/covers.py": {
+      "sha256": "f8f28705b40892d4f17da892c5ff473be5137cb503be456c03f331b779527f04",
+      "license": "MIT"
+    },
+    "src/meanders/data/cluster_family14.json": {
+      "sha256": "5d69338a80f4099b974b61f9552624523786752534f3fb6bd6fcdf885df6453c",
+      "license": "CC-BY-4.0"
+    },
+    "src/meanders/ears.py": {
+      "sha256": "3fb7df55459f7d2d8bfb280b6cfb15e01f785a3ee2815d0d4a62610af1779418",
+      "license": "MIT"
+    },
+    "src/meanders/family_provenance.py": {
+      "sha256": "c8ee841dae3016a1dcb8d93af940a9c95170fa38e2407ecaeb1ffb2dcafc1d89",
+      "license": "MIT"
+    },
+    "src/meanders/family_resources.py": {
+      "sha256": "9937e837b06bfc7c034b4eb61096cfdb246c39c815ca49144fad24bb27c9e8dc",
+      "license": "MIT"
+    },
+    "src/meanders/growth_bounds.py": {
+      "sha256": "43a6741dcc86533a2f6325c9e031e5a174ad19e2e3a319a5c0ec3bc797ecbb2b",
+      "license": "MIT"
+    },
+    "src/meanders/growth_preflight.py": {
+      "sha256": "40dcf7bdc4e4327b02154ad41c9b4f4435a38e708a32dcb5641b0f4cf81b362f",
+      "license": "MIT"
+    },
+    "src/meanders/merging.py": {
+      "sha256": "d602396b80677c71715db792a22fd047f9bf4c44d8dbc736d5770ce5d009a5a6",
+      "license": "MIT"
+    },
+    "src/meanders/noncrossing.py": {
+      "sha256": "6e9360e0f3faded32431c51e4c82ca878f0e5b197f40d6aed08ef24eba5e3e6a",
+      "license": "MIT"
+    },
+    "src/meanders/overlap_index.py": {
+      "sha256": "477267aae7ac91854dffa4b079a2a5132f3678897d2edeb7726b13fc5cd257dd",
+      "license": "MIT"
+    },
+    "src/meanders/sharded_audit.py": {
+      "sha256": "e375d7f075d223fbbc38f24ea7097a03c040e939d8db74636ad5a6b2afca1d70",
+      "license": "MIT"
+    },
+    "src/meanders/sparse_intervals.py": {
+      "sha256": "9052f6751ae3d345762c9d456dd57f4bdb13fa2c9428017e98db82e367b6d4d3",
+      "license": "MIT"
+    },
+    "src/meanders/staged_growth.py": {
+      "sha256": "2c3e49523a5b8b6c512e4b578ebb1bde00a574758527e394886b91610d26d62d",
+      "license": "MIT"
+    },
+    "src/meanders/word_families.py": {
+      "sha256": "011d3bc5e99fff03be454554bb478e2786788e5d0d827f6bd05455a9eadd3392",
+      "license": "MIT"
+    },
+    "src/meanders/words.py": {
+      "sha256": "e9d550159ffb2da5252caffae26946292db6bcb7c1abfc39a93ecbf926b3cf3e",
+      "license": "MIT"
+    },
+    "tools/audit_word_shards.py": {
+      "sha256": "15d90b79500559e12532f0ab4f2c28c3fe8a9c23d9b869fdf8bc0d3ed93dc361",
+      "license": "MIT"
+    },
+    "tools/check_growth_family.py": {
+      "sha256": "6cdb543d48249c57c527b3b4a8424dbf1b8ecb04d3655e2da63b7fb8cf47f4d0",
+      "license": "MIT"
+    },
+    "tools/export_growth_family.cpp": {
+      "sha256": "d00806d7a5cd7abbb8f9477312c6e3df82ce9d52a6cc45826a3bb3c3dc15e7f9",
+      "license": "MIT"
+    },
+    "tools/family_bundle.py": {
+      "sha256": "c8b343a7c28e644f40254e820a11aa64d8e42bb6515ac0ddb3c8bf9bcb4c5025",
+      "license": "MIT"
+    },
+    "tools/staged_growth.py": {
+      "sha256": "72c4734e13b22f9c619444c70321a345c94dd44ad1fb3ad526a4f29eae4c31cc",
+      "license": "MIT"
+    }
+  },
+  "omitted": {
+    "src/meanders/data/cluster_family12.json": "not read by the verification route or the cutoff-14 pilot",
+    "tools/certify_growth_bound.py": "single-process producer for small cutoffs; superseded by the staged route",
+    "tools/check_growth_headroom.py": "campaign planning heuristic, not part of verification",
+    "tools/chpc_cutoff24_preflight.sh": "CHPC/Slurm job script",
+    "tools/chpc_cutoff24_produce.sh": "CHPC/Slurm job script",
+    "tools/chpc_cutoff24_verify.sh": "CHPC/Slurm job script",
+    "tools/chpc_cutoff26_stage.sh": "CHPC/Slurm job script",
+    "tools/chpc_generate26.sh": "CHPC/Slurm job script",
+    "tools/chpc_growth_finish.sh": "CHPC/Slurm job script",
+    "tools/chpc_growth_stage.sh": "CHPC/Slurm job script",
+    "tools/chpc_shard_validation24.sh": "CHPC/Slurm job script",
+    "tools/chpc_staged_validation24.sh": "CHPC/Slurm job script",
+    "tools/chpc_verified_candidate_gate.sh": "CHPC/Slurm job script",
+    "tools/cutoff26_campaign_stage.py": "cluster campaign orchestration",
+    "tools/plan_campaign_recovery.py": "cluster campaign orchestration",
+    "tools/verify_frozen_staged_candidate.py": "one-off gate for a legacy pre-receipt campaign; not used by the verification guide",
+    "tools/verify_growth_bound.py": "calls scripts/check_growth_bound.py, which is not part of the frozen source"
+  }
+}
